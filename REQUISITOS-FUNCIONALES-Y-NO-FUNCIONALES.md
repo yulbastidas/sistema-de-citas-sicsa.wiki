@@ -1,10 +1,10 @@
 # REQUISITOS FUNCIONALES Y NO FUNCIONALES – SISTEMA SICSA
 
-# 4.2.1 Requisitos Funcionales
+# Requisitos Funcionales
 
 ---
 
-## 4.2.1.1 Gestión de usuarios
+## Gestión de usuarios
 
 | Código | Requisito Funcional |
 |---|---|
@@ -14,7 +14,7 @@
 
 ---
 
-## 4.2.1.2 Gestión de pacientes
+## Gestión de pacientes
 
 | Código | Requisito Funcional |
 |---|---|
@@ -23,7 +23,7 @@
 
 ---
 
-## 4.2.1.3 Gestión de médicos y especialidades
+## Gestión de médicos y especialidades
 
 | Código | Requisito Funcional |
 |---|---|
@@ -33,7 +33,7 @@
 
 ---
 
-## 4.2.1.4 Gestión de citas médicas
+## Gestión de citas médicas
 
 | Código | Requisito Funcional |
 |---|---|
@@ -45,7 +45,7 @@
 
 ---
 
-## 4.2.1.5 Estados y control de citas
+## Estados y control de citas
 
 | Código | Requisito Funcional |
 |---|---|
@@ -55,7 +55,7 @@
 
 ---
 
-## 4.2.1.6 Notificaciones y recordatorios
+## Notificaciones y recordatorios
 
 | Código | Requisito Funcional |
 |---|---|
@@ -64,7 +64,7 @@
 
 ---
 
-## 4.2.1.7 Priorización de citas
+## Priorización de citas
 
 | Código | Requisito Funcional |
 |---|---|
@@ -72,7 +72,7 @@
 
 ---
 
-## 4.2.1.8 Seguimiento e indicadores
+## Seguimiento e indicadores
 
 | Código | Requisito Funcional |
 |---|---|
@@ -80,7 +80,7 @@
 
 ---
 
-# 4.2.2 Requisitos No Funcionales
+# Requisitos No Funcionales
 
 | Código | Categoría | Requisito No Funcional |
 |---|---|---|
