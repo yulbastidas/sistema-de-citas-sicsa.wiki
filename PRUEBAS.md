@@ -564,4 +564,100 @@ Las funcionalidades principales del sistema SICSA fueron ejecutadas exitosamente
 **APROBADA**
 
 
+<img width="1913" height="908" alt="image" src="https://github.com/user-attachments/assets/9f0c8447-fac7-41a5-bc97-2501f8a3c677" />
+
+# PUSA-001 — Prueba de usabilidad
+
+## Objetivo
+
+Validar la facilidad de uso, navegación e interacción del sistema SICSA para los diferentes tipos de usuarios definidos dentro de la plataforma.
+
+---
+
+## Precondiciones
+
+- Frontend del sistema SICSA desplegado y en ejecución.
+- Backend activo.
+- Usuarios registrados en el sistema.
+- Conexión estable a internet.
+
+---
+
+## Herramienta utilizada
+
+- Navegador Google Chrome.
+- Sistema SICSA.
+
+---
+
+## Roles evaluados
+
+- Paciente.
+- Administrador.
+- Doctor.
+
+---
+
+## Actividades evaluadas
+
+- Inicio de sesión.
+- Navegación entre módulos.
+- Creación de citas médicas.
+- Visualización de agenda médica.
+- Gestión de citas.
+- Descarga de reportes.
+- Consulta de información médica.
+
+---
+
+## Pasos de ejecución
+
+1. Ingresar al sistema SICSA.
+2. Iniciar sesión con diferentes roles.
+3. Navegar entre módulos del sistema.
+4. Ejecutar funcionalidades principales.
+5. Validar facilidad de interacción y comprensión de la interfaz.
+
+---
+
+## Resultado esperado
+
+- Los usuarios deben navegar fácilmente por la aplicación.
+- Las funcionalidades deben ser comprensibles e intuitivas.
+- La interfaz debe responder correctamente a las acciones del usuario.
+- El sistema debe facilitar la gestión de citas médicas.
+
+---
+
+## Resultado obtenido
+
+La prueba de usabilidad fue ejecutada correctamente sobre los diferentes módulos del sistema SICSA. Los usuarios pudieron interactuar con la plataforma de manera adecuada, comprendiendo las funcionalidades y navegando correctamente entre las diferentes opciones del sistema.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+![](https://github.com/user-attachments/assets/201aceb2-437d-476b-bdcb-b67da1934b63)
+
+---
+
+![](https://github.com/user-attachments/assets/d8cb4565-6424-4227-8f27-ceabc3291c3e)
+
+---
+
+![](https://github.com/user-attachments/assets/bc4db72a-469a-4e28-aea0-f4f913023197)
+
+---
+
+![](https://github.com/user-attachments/assets/0ac3c4c0-b68a-48c5-92d1-8717e7bc4239)
+
+---
+
+![](https://github.com/user-attachments/assets/578a025d-4738-4f67-a25c-0545b8d615b3)
 
