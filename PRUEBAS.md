@@ -18,19 +18,7 @@ Validar que la estructura HTML del sistema SICSA cumpla con los estándares bás
 
 ---
 
-## Datos de prueba
+##  Evidencia 
 
-== Datos de prueba ==
-
-<code>
-http://74.161.42.39:3001/login?role=patient
-</code>
-
-----
-
-== Evidencia ==
-
-“Document checking completed. No errors or warnings to show.”
-
-[[https://github.com/user-attachments/assets/40f3ace4-ff0d-4a1c-9d39-0b29473195ec|Evidencia validación W3C]]
+<img width="1902" height="948" alt="image" src="https://github.com/user-attachments/assets/ead3f06c-34c9-4e83-bcc4-f52cdd64639b" />
 
