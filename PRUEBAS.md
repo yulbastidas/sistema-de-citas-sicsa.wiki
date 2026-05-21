@@ -997,4 +997,4 @@ Lo anterior garantiza adecuada visualización y accesibilidad para los usuarios.
 
 ## Evidencia
 
-![Validación WCAG](https://github.com/user-attachments/assets/4e34fb6c-64b9-4d84-b30c-f11e94f4fbc6)
+<img width="1918" height="922" alt="image" src="https://github.com/user-attachments/assets/0d928e15-6672-4d26-8c91-a63d122bf4b1" />
