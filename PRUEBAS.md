@@ -496,5 +496,72 @@ La prueba de carga fue ejecutada exitosamente mediante Apache JMeter. El sistema
 ![Graph Results](https://github.com/user-attachments/assets/0b888572-a955-4186-b4eb-20447264055f)
 
 
+# PR-007 — Pruebas funcionales
+
+## Objetivo
+
+Validar el correcto funcionamiento de las funcionalidades principales del sistema SICSA mediante la ejecución de casos de prueba funcionales asociados a las historias de usuario definidas durante el desarrollo del proyecto.
+
+---
+
+## Metodología aplicada
+
+Las pruebas funcionales fueron documentadas y gestionadas dentro del GitHub Project del sistema SICSA, utilizando historias de usuario y casos de prueba alineados con los lineamientos de la norma ISO/IEC/IEEE 29119.
+
+Cada historia de usuario cuenta con:
+
+- Objetivo.
+- Precondiciones.
+- Datos de prueba.
+- Pasos de ejecución.
+- Resultado esperado.
+- Resultado obtenido.
+- Estado de la prueba.
+- Evidencia de ejecución.
+
+---
+
+## Historias de usuario evaluadas
+
+Las pruebas funcionales ejecutadas se encuentran registradas en el GitHub Project del sistema SICSA mediante historias de usuario y casos de prueba funcionales.
+
+Entre las funcionalidades evaluadas se encuentran:
+
+- Inicio de sesión de pacientes.
+- Inicio de sesión de administradores.
+- Gestión médica por parte del doctor.
+- Creación de citas médicas.
+- Cancelación de citas.
+- Gestión de lista de espera.
+- Visualización de agendas médicas.
+- Descarga de reportes.
+- Automatización de notificaciones.
+
+---
+
+## Plataforma colaborativa utilizada
+
+- GitHub Projects.
+- GitHub Issues.
+- GitHub Wiki.
+
+Repositorio:
+
+```text
+https://github.com/yulbastidas/sistema-de-citas-sicsa
+```
+
+---
+
+## Resultado obtenido
+
+Las funcionalidades principales del sistema SICSA fueron ejecutadas exitosamente mediante casos de prueba funcionales asociados a las historias de usuario registradas en el GitHub Project del proyecto.
+
+---
+
+## Estado
+
+**APROBADA**
+
 
 
