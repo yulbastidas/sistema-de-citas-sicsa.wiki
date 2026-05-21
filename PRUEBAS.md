@@ -395,5 +395,106 @@ La prueba de rendimiento fue ejecutada exitosamente mediante Apache JMeter. El s
 
 
 
+# PR-006 — Prueba de carga
+
+## Objetivo
+
+Validar el comportamiento y estabilidad del sistema SICSA bajo condiciones de alta concurrencia mediante múltiples solicitudes simultáneas realizadas con Apache JMeter.
+
+---
+
+## Precondiciones
+
+- Frontend del sistema SICSA desplegado y en ejecución.
+- Backend del sistema SICSA activo.
+- Base de datos MySQL operativa.
+- Apache JMeter instalado.
+- Conexión estable a internet.
+
+---
+
+## Herramienta utilizada
+
+- Apache JMeter.
+- Summary Report.
+- Aggregate Report.
+- Graph Results.
+
+---
+
+## Configuración de la prueba
+
+### Thread Group
+
+- Usuarios concurrentes: 50.
+- Ramp-Up Period: 20 segundos.
+- Loop Count: 10.
+
+---
+
+## Endpoints evaluados
+
+- GET — Inicio SICSA.
+- GET — Login SICSA.
+- POST — Login API.
+- POST — Crear Cita.
+
+---
+
+## Pasos de ejecución
+
+1. Abrir Apache JMeter.
+2. Crear un Test Plan.
+3. Configurar un Thread Group con múltiples usuarios concurrentes.
+4. Agregar solicitudes HTTP GET y POST.
+5. Configurar los listeners:
+   - Summary Report.
+   - Aggregate Report.
+   - Graph Results.
+6. Ejecutar la prueba de carga.
+7. Analizar métricas de rendimiento y estabilidad.
+
+---
+
+## Resultado esperado
+
+- El sistema debe soportar múltiples solicitudes concurrentes.
+- El servicio debe mantenerse disponible durante toda la prueba.
+- Las solicitudes HTTP deben procesarse correctamente.
+- Los tiempos de respuesta deben mantenerse estables.
+
+---
+
+## Resultado obtenido
+
+La prueba de carga fue ejecutada exitosamente mediante Apache JMeter. El sistema SICSA respondió a múltiples solicitudes concurrentes manteniendo estabilidad operativa y disponibilidad del servicio durante la ejecución de la prueba.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+### Summary Report
+
+![Summary Report](https://github.com/user-attachments/assets/06c8f753-4375-4b4e-b248-5356844a2c98)
+
+---
+
+### Aggregate Report
+
+![Aggregate Report](https://github.com/user-attachments/assets/0fc778de-db30-4639-aafa-c8f6a9903bed)
+
+---
+
+### Graph Results
+
+![Graph Results](https://github.com/user-attachments/assets/0b888572-a955-4186-b4eb-20447264055f)
+
+
 
 
