@@ -764,3 +764,204 @@ La prueba de compatibilidad fue ejecutada exitosamente sobre diferentes navegado
 ### iPhone 14 Pro Max
 
 ![](https://github.com/user-attachments/assets/3332afad-5415-4d91-95ca-61b6cffc77c5)
+
+
+
+# PSB-001 — Pruebas de seguridad básicas
+
+## Objetivo
+
+Validar los mecanismos básicos de seguridad implementados en el sistema SICSA, garantizando la protección de rutas, control de acceso por roles, validación de entradas y manejo seguro de errores del backend.
+
+---
+
+## Precondiciones
+
+- Backend y frontend desplegados correctamente.
+- Contenedores Docker activos.
+- Sistema SICSA en ejecución.
+- Navegador web disponible.
+- API protegida mediante JWT.
+- Roles configurados en el sistema.
+
+---
+
+## Herramientas utilizadas
+
+- Google Chrome.
+- Terminal Linux Ubuntu.
+- Backend NestJS.
+- JWT Authentication.
+- TypeORM.
+- Validaciones frontend HTML5.
+
+---
+
+## Datos de prueba
+
+### URL Frontend
+
+```text
+http://74.161.42.39:3001
+```
+
+### URL Backend
+
+```text
+http://74.161.42.39:3000
+```
+
+---
+
+# Prueba 1 — Protección JWT en rutas privadas
+
+## Descripción
+
+Se intentó acceder directamente a un endpoint protegido del backend sin enviar token JWT de autenticación.
+
+## Endpoint evaluado
+
+```text
+http://74.161.42.39:3000/appointments/all
+```
+
+## Resultado esperado
+
+El sistema debe bloquear el acceso y responder con código HTTP 401 Unauthorized.
+
+## Resultado obtenido
+
+La API respondió correctamente con el mensaje:
+
+```json
+{"message":"Unauthorized","statusCode":401}
+```
+
+confirmando que las rutas protegidas requieren autenticación válida mediante JWT.
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![JWT Unauthorized](https://github.com/user-attachments/assets/939b2042-61a1-4de7-acb6-1ad52b9daec9)
+
+---
+
+# Prueba 2 — Control de acceso por roles (RBAC)
+
+## Descripción
+
+Se intentó iniciar sesión utilizando un rol diferente al asignado al usuario autenticado dentro del sistema.
+
+## Resultado esperado
+
+El sistema debe impedir el acceso y mostrar un mensaje indicando incompatibilidad entre el rol seleccionado y el usuario autenticado.
+
+## Resultado obtenido
+
+El sistema detectó correctamente la inconsistencia del rol y bloqueó el acceso mostrando el mensaje:
+
+```text
+El rol seleccionado no coincide con el usuario
+```
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![RBAC](https://github.com/user-attachments/assets/1dcade72-2f18-4600-bc2f-70e926de0866)
+
+---
+
+# Prueba 3 — Protección contra SQL Injection
+
+## Descripción
+
+Se realizaron intentos de inyección SQL en el formulario de autenticación utilizando caracteres especiales y consultas manipuladas.
+
+## Prueba realizada
+
+```sql
+' OR 1=1 --
+```
+
+y
+
+```sql
+admin'--
+```
+
+## Resultado esperado
+
+El sistema debe rechazar entradas maliciosas y evitar la ejecución de consultas SQL manipuladas.
+
+## Resultado obtenido
+
+El frontend validó correctamente el formato del correo electrónico y bloqueó el procesamiento de datos inválidos, evitando posibles ataques de SQL Injection.
+
+## Estado
+
+# APROBADA
+
+## Evidencia 1
+
+![SQL Injection 1](https://github.com/user-attachments/assets/97a82c26-34c7-4ee4-a3a1-bc7158aa24d3)
+
+## Evidencia 2
+
+![SQL Injection 2](https://github.com/user-attachments/assets/54813058-aed3-46c9-9f6e-ddb1a76f48fc)
+
+---
+
+# Prueba 4 — Manejo seguro de rutas inexistentes
+
+## Descripción
+
+Se intentó acceder manualmente a una ruta inexistente dentro del backend del sistema.
+
+## Ruta evaluada
+
+```text
+http://74.161.42.39:3000/test
+```
+
+## Resultado esperado
+
+El backend debe responder con error controlado HTTP 404 Not Found sin exponer información sensible del servidor.
+
+## Resultado obtenido
+
+El sistema respondió correctamente con:
+
+```json
+{"message":"Cannot GET /test","error":"Not Found","statusCode":404}
+```
+
+demostrando un manejo seguro de rutas inexistentes.
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![404 Not Found](https://github.com/user-attachments/assets/f5cf69e8-0f52-479d-a3a5-86960b833d0e)
+
+---
+
+# Conclusión
+
+Las pruebas de seguridad básicas realizadas sobre SICSA permitieron validar correctamente:
+
+- Protección de endpoints mediante JWT.
+- Implementación de control de acceso basado en roles (RBAC).
+- Validaciones contra intentos de SQL Injection.
+- Manejo seguro de errores y rutas inexistentes.
+- Restricción de acceso no autorizado al backend.
+
+Los resultados obtenidos evidencian que el sistema implementa mecanismos básicos de seguridad adecuados para proteger la integridad y el acceso a la información.
+
