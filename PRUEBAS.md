@@ -37,13 +37,12 @@ Validar que la interfaz web del sistema SICSA cumpla criterios básicos de acces
 - Chrome DevTools.
 
 ## Datos de prueba
+
 URL evaluada:
 
-```txt
 http://74.161.42.39:3001/login?role=patient
 
 ## Evidencia
 
 ![Prueba de accesibilidad](https://github.com/user-attachments/assets/5d957bfe-1332-4f6c-9e8b-1b8a49f38222)
-
 
