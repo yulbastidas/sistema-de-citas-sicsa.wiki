@@ -146,3 +146,83 @@ El backend respondió correctamente a la solicitud realizada sobre la ruta prote
 ![](https://github.com/user-attachments/assets/d06cfb0e-ff71-4d20-bfc8-b76bed3efb71)
 
 
+
+
+
+# PLAT-001 — Prueba de latencia y tiempos de respuesta
+
+## Objetivo
+Validar los tiempos de respuesta del frontend y backend del sistema SICSA, verificando que los servicios respondan en tiempos adecuados durante la ejecución de solicitudes HTTP.
+
+---
+
+## Precondiciones
+
+- Máquina virtual activa.
+- Backend y frontend desplegados.
+- Servicios Docker en ejecución.
+- Acceso a terminal Linux.
+
+---
+
+## Herramienta utilizada
+
+- Curl
+- Terminal Linux Ubuntu
+- Docker
+
+---
+
+## Datos de prueba
+
+### Frontend
+
+```txt
+http://74.161.42.39:3001/login?role=patient
+```
+
+### Backend
+
+```txt
+http://74.161.42.39:3000/appointments/all
+```
+
+---
+
+## Pasos de ejecución
+
+1. Ingresar a la máquina virtual del sistema SICSA.
+2. Ejecutar comando curl para medir tiempo de respuesta del frontend.
+3. Ejecutar comando curl para medir tiempo de respuesta del backend.
+4. Registrar los tiempos obtenidos.
+5. Verificar estabilidad de respuesta de los servicios.
+
+---
+
+## Resultado esperado
+
+- El frontend debe responder correctamente en tiempos bajos.
+- El backend debe responder correctamente a solicitudes HTTP.
+- El sistema debe mantener estabilidad durante las consultas.
+
+---
+
+## Resultado obtenido
+
+El frontend respondió correctamente con un tiempo total aproximado de `0.004285 segundos`.  
+El backend respondió correctamente con un tiempo total aproximado de `0.011769 segundos`, evidenciando baja latencia y correcta disponibilidad de los servicios.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+![](https://github.com/user-attachments/assets/8913c35a-0321-4e51-86b1-28dbd06ad3dc)
+
+
+
