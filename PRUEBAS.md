@@ -305,5 +305,95 @@ Se realizó la validación de conectividad hacia la dirección IP pública del s
 ![](https://github.com/user-attachments/assets/81dc0115-1543-4d4c-937a-5fa3e973620d)
 
 
+# PR-005 — Prueba de rendimiento y carga
+
+## Objetivo
+
+Validar el rendimiento y estabilidad del sistema SICSA bajo múltiples solicitudes concurrentes utilizando Apache JMeter, verificando tiempos de respuesta y comportamiento general de la aplicación.
+
+---
+
+## Precondiciones
+
+- Frontend del sistema SICSA desplegado y en ejecución.
+- Backend del sistema SICSA activo.
+- Base de datos MySQL operativa.
+- Apache JMeter instalado.
+- Conexión estable a internet.
+
+---
+
+## Herramienta utilizada
+
+- Apache JMeter.
+- Summary Report.
+- Aggregate Report.
+- Graph Results.
+
+---
+
+## Configuración de la prueba
+
+### Thread Group
+
+- Usuarios concurrentes: 20
+- Ramp-Up Period: 10 segundos.
+- Loop Count: 5.
+
+---
+
+## Endpoints evaluados
+
+- GET — Inicio SICSA.
+- GET — Login SICSA.
+- POST — Login API.
+- POST — Crear Cita.
+
+---
+
+## Pasos de ejecución
+
+1. Abrir Apache JMeter.
+2. Crear un Test Plan.
+3. Configurar un Thread Group.
+4. Agregar solicitudes HTTP GET y POST.
+5. Configurar los listeners:
+   - Summary Report.
+   - Aggregate Report.
+   - View Results Tree.
+   - Graph Results.
+6. Ejecutar la prueba de carga.
+7. Analizar métricas de respuesta y estabilidad.
+
+---
+
+## Resultado esperado
+
+- El sistema debe responder correctamente bajo múltiples solicitudes concurrentes.
+- No deben presentarse errores críticos.
+- Los tiempos de respuesta deben mantenerse estables.
+- El porcentaje de error debe permanecer en 0%.
+- Las solicitudes HTTP deben completarse satisfactoriamente.
+
+---
+
+## Resultado obtenido
+
+La prueba de rendimiento fue ejecutada exitosamente mediante Apache JMeter. El sistema SICSA respondió correctamente a múltiples solicitudes concurrentes, manteniendo estabilidad operativa y sin presentar fallos críticos durante la ejecución de las pruebas.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+![Prueba de rendimiento SICSA](https://github.com/user-attachments/assets/f832edb7-5fce-4255-a240-6f1d69bcf276)
+
+
+
 
 
