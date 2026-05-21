@@ -965,3 +965,36 @@ Las pruebas de seguridad básicas realizadas sobre SICSA permitieron validar cor
 
 Los resultados obtenidos evidencian que el sistema implementa mecanismos básicos de seguridad adecuados para proteger la integridad y el acceso a la información.
 
+
+# Prueba adicional — Validación de contraste y accesibilidad WCAG
+
+## Descripción
+
+Se realizó una validación visual de accesibilidad utilizando la extensión WCAG Contrast Checker en Google Chrome para verificar el contraste entre colores de fondo y texto dentro del sistema SICSA.
+
+## Herramienta utilizada
+
+- WCAG Contrast Checker.
+- Google Chrome DevTools.
+
+## Resultado esperado
+
+El sistema debe cumplir con los niveles de contraste establecidos por las pautas WCAG para garantizar una correcta legibilidad y accesibilidad visual.
+
+## Resultado obtenido
+
+La herramienta validó correctamente el contraste de colores utilizado en la interfaz del sistema, obteniendo:
+
+- Relación de contraste: 21:1
+- Cumplimiento nivel AA.
+- Cumplimiento nivel AAA.
+
+Lo anterior garantiza adecuada visualización y accesibilidad para los usuarios.
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![Validación WCAG](https://github.com/user-attachments/assets/4e34fb6c-64b9-4d84-b30c-f11e94f4fbc6)
