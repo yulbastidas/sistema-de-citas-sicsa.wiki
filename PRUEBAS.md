@@ -997,4 +997,79 @@ Lo anterior garantiza adecuada visualización y accesibilidad para los usuarios.
 
 ## Evidencia
 
-<img width="1918" height="922" alt="image" src="https://github.com/user-attachments/assets/0d928e15-6672-4d26-8c91-a63d122bf4b1" />
+![Validación WCAG](https://github.com/user-attachments/assets/0d928e15-6672-4d26-8c91-a63d122bf4b1)
+
+
+# Prueba adicional — Identificación de tecnologías utilizadas
+
+## Descripción
+
+Se realizó una validación de tecnologías implementadas en el frontend del sistema SICSA utilizando la extensión Wappalyzer en Google Chrome.
+
+## Herramienta utilizada
+
+- Wappalyzer.
+- Google Chrome.
+
+## Resultado esperado
+
+La herramienta debe identificar correctamente las tecnologías utilizadas en el desarrollo del sistema.
+
+## Resultado obtenido
+
+La extensión identificó correctamente las tecnologías utilizadas en el sistema SICSA, entre ellas:
+
+- React.
+- Next.js 16.2.2.
+- Tailwind CSS.
+- Lucide Icons.
+
+Esto confirma el correcto despliegue y funcionamiento de la arquitectura frontend implementada.
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![Tecnologías detectadas](https://github.com/user-attachments/assets/af34ed58-d00e-40d0-826d-b983e731c75c)
+
+
+
+# Prueba adicional — Evaluación de accesibilidad con WAVE
+
+## Descripción
+
+Se realizó una evaluación de accesibilidad del dashboard del paciente utilizando la herramienta WAVE (Web Accessibility Evaluation Tool) con el fin de identificar posibles errores, alertas y validaciones relacionadas con accesibilidad web.
+
+## Herramienta utilizada
+
+- WAVE Accessibility Tool.
+- Google Chrome.
+
+## Resultado esperado
+
+El sistema debe cumplir correctamente con criterios básicos de accesibilidad web, manteniendo bajo número de errores críticos y adecuada estructura semántica.
+
+## Resultado obtenido
+
+La herramienta WAVE mostró los siguientes resultados:
+
+- 2 errores detectados.
+- 0 errores de contraste.
+- 5 alertas informativas.
+- 2 características positivas detectadas.
+- 6 elementos estructurales identificados.
+- 5 componentes ARIA implementados.
+
+Además, el sistema obtuvo un puntaje AIM de 9/10, evidenciando un alto nivel de accesibilidad visual y estructural.
+
+## Estado
+
+# APROBADA
+
+## Evidencia
+
+![Prueba WAVE](https://github.com/user-attachments/assets/dfe3fab0-524a-4a2f-baf1-ac933602c6d4)
+
+
