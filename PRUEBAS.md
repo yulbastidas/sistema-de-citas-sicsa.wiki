@@ -226,3 +226,84 @@ El backend respondió correctamente con un tiempo total aproximado de `0.011769 
 
 
 
+# PCON-001 — Validación de conectividad mediante traceroute
+
+## Objetivo
+Validar la conectividad de red entre el servidor donde se encuentra desplegado el sistema SICSA y la dirección IP pública configurada para el acceso al sistema.
+
+---
+
+## Precondiciones
+
+- Máquina virtual activa.
+- Conexión a internet disponible.
+- Herramienta `traceroute` instalada en Linux Ubuntu.
+- Servicios del sistema SICSA desplegados.
+
+---
+
+## Herramienta utilizada
+
+- Traceroute
+- Terminal Linux Ubuntu
+
+---
+
+## Datos de prueba
+
+### Dirección IP evaluada
+
+```txt
+74.161.42.39
+```
+
+---
+
+## Pasos de ejecución
+
+1. Acceder a la máquina virtual del proyecto SICSA.
+2. Instalar la herramienta traceroute mediante:
+
+```bash
+sudo apt install traceroute -y
+```
+
+3. Ejecutar el comando:
+
+```bash
+traceroute 74.161.42.39
+```
+
+4. Verificar la conectividad y respuesta de red.
+5. Analizar los saltos generados durante la traza.
+
+---
+
+## Resultado esperado
+
+- El sistema debe ejecutar correctamente el comando `traceroute`.
+- Debe existir conectividad hacia la IP pública del sistema SICSA.
+- La red debe responder a la solicitud de trazabilidad.
+
+---
+
+## Resultado obtenido
+
+La herramienta `traceroute` fue ejecutada correctamente desde la máquina virtual Linux Ubuntu.  
+Se realizó la validación de conectividad hacia la dirección IP pública del sistema SICSA, evidenciando respuesta de red y disponibilidad de comunicación entre nodos.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+![](https://github.com/user-attachments/assets/81dc0115-1543-4d4c-937a-5fa3e973620d)
+
+
+
+
