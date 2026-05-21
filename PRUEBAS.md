@@ -564,8 +564,6 @@ Las funcionalidades principales del sistema SICSA fueron ejecutadas exitosamente
 **APROBADA**
 
 
-<img width="1913" height="908" alt="image" src="https://github.com/user-attachments/assets/9f0c8447-fac7-41a5-bc97-2501f8a3c677" />
-
 # PUSA-001 — Prueba de usabilidad
 
 ## Objetivo
