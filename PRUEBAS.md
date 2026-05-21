@@ -659,3 +659,108 @@ La prueba de usabilidad fue ejecutada correctamente sobre los diferentes módulo
 
 ![](https://github.com/user-attachments/assets/578a025d-4738-4f67-a25c-0545b8d615b3)
 
+
+
+
+
+# PCOMP-001 — Prueba de compatibilidad entre navegadores y dispositivos
+
+## Objetivo
+
+Validar la compatibilidad y correcta visualización del sistema SICSA en diferentes navegadores web y dispositivos móviles, garantizando una experiencia de usuario adecuada y funcionamiento estable de la plataforma.
+
+---
+
+## Precondiciones
+
+- Frontend del sistema SICSA desplegado y en ejecución.
+- Backend del sistema SICSA activo.
+- Conexión estable a internet.
+- Navegadores web instalados.
+- Herramientas responsive disponibles en DevTools.
+
+---
+
+## Herramienta utilizada
+
+- Google Chrome.
+- Microsoft Edge.
+- Chrome DevTools Responsive Mode.
+
+---
+
+## Navegadores y dispositivos evaluados
+
+- Google Chrome.
+- Microsoft Edge.
+- Samsung Galaxy S8+.
+- iPhone 14 Pro Max.
+
+---
+
+## Actividades evaluadas
+
+- Inicio de sesión.
+- Navegación entre módulos.
+- Visualización del dashboard.
+- Responsive design.
+- Visualización de componentes.
+- Adaptación de formularios y botones.
+
+---
+
+## Pasos de ejecución
+
+1. Abrir el sistema SICSA en diferentes navegadores.
+2. Iniciar sesión con usuarios válidos.
+3. Navegar entre módulos del sistema.
+4. Ejecutar pruebas responsive mediante DevTools.
+5. Verificar correcta adaptación visual en dispositivos móviles.
+6. Validar funcionamiento general de la interfaz.
+
+---
+
+## Resultado esperado
+
+- El sistema debe visualizarse correctamente en diferentes navegadores.
+- La interfaz debe adaptarse correctamente a dispositivos móviles.
+- Los componentes visuales deben mantenerse organizados.
+- Las funcionalidades deben ejecutarse sin errores visuales o de navegación.
+
+---
+
+## Resultado obtenido
+
+La prueba de compatibilidad fue ejecutada exitosamente sobre diferentes navegadores y dispositivos móviles. El sistema SICSA presentó una correcta adaptación responsive y funcionamiento estable en Google Chrome, Microsoft Edge, Samsung Galaxy S8+ e iPhone 14 Pro Max.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+### Microsoft Edge
+
+![](https://github.com/user-attachments/assets/cef5ab50-758a-4f44-baaa-cbea2dc82a4d)
+
+---
+
+### Google Chrome
+
+![](https://github.com/user-attachments/assets/8a4f6bb7-ee05-435d-9773-4a3c2296b30c)
+
+---
+
+### Samsung Galaxy S8+
+
+![](https://github.com/user-attachments/assets/93947071-2353-4a90-9e34-b8d8bcaef218)
+
+---
+
+### iPhone 14 Pro Max
+
+![](https://github.com/user-attachments/assets/3332afad-5415-4d91-95ca-61b6cffc77c5)
