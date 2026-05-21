@@ -46,3 +46,103 @@ http://74.161.42.39:3001/login?role=patient
 
 ![Prueba de accesibilidad](https://github.com/user-attachments/assets/5d957bfe-1332-4f6c-9e8b-1b8a49f38222)
 
+
+# PDISP-001 — Prueba de disponibilidad del sistema
+
+## Objetivo
+Validar la disponibilidad de los servicios principales del sistema SICSA, verificando el funcionamiento del frontend, backend y contenedores Docker desplegados en el servidor.
+
+---
+
+## Precondiciones
+
+- Máquina virtual activa.
+- Contenedores Docker desplegados.
+- Backend y frontend configurados correctamente.
+- Conexión a internet disponible.
+
+---
+
+## Herramienta utilizada
+
+- Docker
+- Curl
+- Terminal Linux Ubuntu
+- Navegador Google Chrome
+
+---
+
+## Datos de prueba
+
+### Frontend
+
+```txt
+http://74.161.42.39:3001/login?role=patient
+```
+
+### Backend
+
+```txt
+http://74.161.42.39:3000/appointments/all
+```
+
+---
+
+## Pasos de ejecución
+
+1. Ingresar a la máquina virtual del proyecto SICSA.
+2. Ejecutar el comando:
+
+```bash
+docker ps
+```
+
+3. Verificar que los contenedores Docker estén activos.
+4. Consultar el frontend desde navegador web.
+5. Consultar el backend mediante `curl`.
+6. Verificar las respuestas obtenidas.
+
+---
+
+## Resultado esperado
+
+- Los contenedores Docker deben encontrarse activos.
+- El frontend debe cargar correctamente.
+- El backend debe responder solicitudes HTTP.
+- El sistema debe permanecer disponible durante la validación.
+
+---
+
+## Resultado obtenido
+
+Los contenedores Docker se encontraron activos correctamente.  
+El frontend cargó sin inconvenientes desde el navegador web.  
+El backend respondió correctamente a la solicitud realizada sobre la ruta protegida `/appointments/all`, retornando el código `401 Unauthorized`, evidenciando que el servicio está disponible y que la seguridad JWT se encuentra activa.
+
+---
+
+## Estado
+
+**APROBADA**
+
+---
+
+## Evidencia
+
+### Contenedores Docker activos
+
+![](https://github.com/user-attachments/assets/f292f4be-b3ea-4e72-9f41-bec10453c8a6)
+
+---
+
+### Disponibilidad del frontend
+
+![](https://github.com/user-attachments/assets/068674bb-5b8f-4124-8858-ad81a4070275)
+
+---
+
+### Disponibilidad del backend
+
+![](https://github.com/user-attachments/assets/d06cfb0e-ff71-4d20-bfc8-b76bed3efb71)
+
+
